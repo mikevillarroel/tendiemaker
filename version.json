@@ -1,12 +1,9 @@
 {
   "app": "tendiemaker",
-  "latest_version": "1.1.0",
+  "latest_version": "1.1.1",
   "notes": [
-    "Edit Before You Build: Looks, Adjust and Text baked into your tendie",
-    "New Edit view with live phone-frame preview",
-    "Flash zoom fixed: tendies flash exactly as previewed",
-    "Built-in tunnel (developer-certificate installs) + Clean Old Descriptors"
+    "Maintenance update"
   ],
-  "page_url": "https://mikevillarroel.github.io/buildbox-ios/download.html?app=tendiemaker&v=1.1.0&ipa=https%3A%2F%2Fgithub.com%2Fmikevillarroel%2Ftendiemaker%2Freleases%2Fdownload%2Fv1.1.0%2FTendieMaker-1.1.0.ipa&size=103%2BMB&notes=Edit%20Before%20You%20Build%3A%20Looks%2C%20Adjust%20and%20Text%20baked%20into%20your%20tendie%3B%20New%20Edit%20view%20with%20live%20phone-frame%20preview%3B%20Flash%20zoom%20fixed%3A%20tendies%20flash%20exactly%20as%20previewed%3B%20Built-in%20tunnel%20%28developer-certificate%20installs%29%20%2B%20Clean%20Old%20Descriptors",
-  "ipa_url": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.0/TendieMaker-1.1.0.ipa"
+  "page_url": "https://mikevillarroel.github.io/buildbox-ios/download.html?app=tendiemaker&v=1.1.1&ipa=https%3A%2F%2Fgithub.com%2Fmikevillarroel%2Ftendiemaker%2Freleases%2Fdownload%2Fv1.1.1%2FTendieMaker-1.1.1.ipa&size=103%2BMB&notes=Maintenance%20update",
+  "ipa_url": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa"
 }
