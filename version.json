@@ -1,9 +1,9 @@
 {
   "app": "tendiemaker",
-  "latest_version": "1.1.1",
+  "latest_version": "1.1.2",
   "notes": [
-    "Maintenance update"
+    "Pack 4 \u2014 10 new tendies. Installs as a new app (com.tendiemaker.app)."
   ],
-  "page_url": "https://mikevillarroel.github.io/buildbox-ios/download.html?app=tendiemaker&v=1.1.1&ipa=https%3A%2F%2Fgithub.com%2Fmikevillarroel%2Ftendiemaker%2Freleases%2Fdownload%2Fv1.1.1%2FTendieMaker-1.1.1.ipa&size=103%2BMB&notes=Maintenance%20update",
-  "ipa_url": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa"
+  "page_url": "https://mikevillarroel.github.io/buildbox-ios/download.html?app=tendiemaker&v=1.1.2&ipa=https%3A%2F%2Fgithub.com%2Fmikevillarroel%2Ftendiemaker%2Freleases%2Fdownload%2Fv1.1.2%2FTendieMaker-1.1.2.ipa&size=103%2BMB&notes=Pack%204%20%E2%80%94%2010%20new%20tendies.%20Installs%20as%20a%20new%20app%20%28com.tendiemaker.app%29.",
+  "ipa_url": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa"
 }
